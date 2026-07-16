@@ -1,0 +1,1746 @@
+@font-face {
+    font-family: "poppins-light";
+    src: url(/Site\ 4/fonts/Poppins-Light.ttf)
+}
+
+@font-face {
+    font-family: "poppins-medium";
+    src: url(/Site\ 4/fonts/Poppins-Medium.ttf)
+}
+
+
+@font-face {
+    font-family: "poppins-semibold";
+    src: url(/Site\ 4/fonts/poppins-semibold.ttf)
+}
+
+@font-face {
+    font-family: "poppins-regular";
+    src: url(/Site\ 4/fonts/poppins-regular.ttf)
+}
+
+
+@font-face {
+    font-family: "Fraunces-Italic";
+    src: url(/Site\ 4/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf)
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url(/Site\ 4/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf)
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F9F8F6;
+}
+
+.navbar {
+    position: absolute;
+    position: fixed;
+    z-index: 9999;
+    display: flex;
+    padding: 16px 40px;
+    width: max-content;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(241, 239, 236, 0.8);
+    backdrop-filter: blur(15px);
+}
+
+.nav-links ul {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    list-style: none;
+    font-family: "poppins-medium", 'sans-serif';
+    font-size: 14px;
+    color: #191614;
+    letter-spacing: -0.3px;
+    padding: 8px 16px;
+    border-radius: 99px;
+}
+
+.navbar .nav-links a:hover {
+    border-radius: 99px;
+    background: rgba(25, 22, 20, 0.10);
+}
+
+.navbar .material-symbols-outlined {
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.top-section {
+    background-color: #F1EFEC;
+    display: flex;
+    height: 90vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+}
+
+.top-section-maxwidth {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+h1 {
+    font-family: "poppins-semibold", 'sans-serif';
+    font-weight: 500;
+    font-size: 85px;
+    text-align: left;
+    line-height: 85%;
+    letter-spacing: -4px;
+    text-align: center;
+    color: #251B14;
+}
+
+h1 .h1-fraunces {
+    font-family: "Fraunces-Italic", 'sans-serif';
+    font-weight: 500;
+    font-size: 96px;
+    font-stretch: 110%;
+    font-style: italic;
+    font-optical-sizing: auto;
+}
+
+.title-h1 h1 {
+    color: #191614;
+    font-family: "poppins-medium", 'sans-serif';
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    letter-spacing: -2.56px;
+    text-align: left;
+}
+
+h1 .h1-fraunces-page {
+    color: #412E21;
+    font-family: Fraunces;
+    font-size: 74px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 110%;
+    letter-spacing: -2.96px;
+}
+
+.top-section-titre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.top-section-titre p {
+    text-align: center;
+    line-height: 119%;
+    color: #251B14;
+}
+
+
+.bouton-secondaire {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 12px 20px;
+    border-radius: 99px;
+    border: 1.5px solid #251B14;
+    gap: 16px;
+    transition: 0.5s;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+}
+
+.bouton-secondaire p {
+    font-family: 'poppins-medium', 'sans-serif';
+    letter-spacing: -0.3px;
+    font-size: 14px;
+    color: #251B14;
+}
+
+.bouton-secondaire:hover {
+    background-color: #251B14;
+}
+
+.bouton-secondaire:hover p {
+    color: #F1EFEC;
+}
+
+.content-section {
+    display: flex;
+    max-width: 1440px;
+    padding-top: 90px;
+    padding-bottom: 64px;
+    margin: 0 auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 190px;
+}
+
+.procedure {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 80px;
+    align-items: flex-start;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.a-propos {
+    display: flex;
+    padding: 0px 80px;
+    align-items: flex-start;
+    gap: 48px;
+    align-self: stretch;
+}
+
+
+.a-propos-title {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    flex: 1 0 0;
+    min-width: 280px;
+}
+
+.equipe-tab,
+.tarification,
+.equipe {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 80px;
+    align-items: center;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.equipe-tab {
+    max-width: 1440px;
+    margin: auto;
+}
+
+.equipe-tab-title,
+.tarification-title,
+.rendez-vous-title,
+.equipe-title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex: 1 0 0;
+}
+
+.color-lines {
+    display: flex;
+    width: 80px;
+    height: 2px;
+    align-items: center;
+}
+
+.color-lines-blue {
+    flex: 1 0 0;
+    align-self: stretch;
+    background: #48A3E0;
+}
+
+.color-lines-yellow {
+    flex: 1 0 0;
+    align-self: stretch;
+    background: #FAC05E;
+}
+
+.color-lines-red {
+    flex: 1 0 0;
+    align-self: stretch;
+    background: #DA4B01;
+}
+
+.sous-titre {
+    display: flex;
+    max-width: 600px;
+    color: #191614;
+    padding-top: 24px;
+}
+
+.sous-titre p {
+    color: #191614;
+    text-align: center;
+    line-height: 162%;
+    /* 25.92px */
+}
+
+h2 {
+    color: #191614;
+    font-family: 'poppins-light', 'sans-serif';
+    font-weight: 550;
+    font-size: 48px;
+    line-height: 107%;
+    letter-spacing: -1.6px;
+}
+
+h2 .h2-fraunces {
+    color: #191614;
+    font-family: 'Fraunces-Italic', 'sans-serif';
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 107%;
+    letter-spacing: -1.6px;
+}
+
+.rendez-vous .title,
+.equipe .title {
+    justify-content: center;
+}
+
+.rendez-vous-title h2 {
+    text-align: center;
+    color: #FFF;
+}
+
+.rendez-vous-title .h2-fraunces {
+    color: #FFF;
+}
+
+h3 {
+    color: #412E21;
+    font-family: 'poppins-regular', 'sans-serif';
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 90%;
+    /* 47.4px */
+    letter-spacing: -2.4px;
+    ;
+}
+
+h3 .h3-fraunces {
+    color: #412E21;
+    font-family: 'fraunces', 'sans-serif';
+    font-size: 88px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 79%;
+    letter-spacing: -3px;
+}
+
+
+h3 .h3-fraunces-small {
+    color: #191614;
+    font-family: 'fraunces', 'sans-serif';
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 107%;
+    /* 42.8px */
+    letter-spacing: -1.6px;
+}
+
+.membre-description .h3-fraunces-small {
+    color: #191614;
+    font-family: 'fraunces', 'sans-serif';
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 107%;
+    /* 42.8px */
+    letter-spacing: -1.6px;
+}
+
+h4 {
+    color: #000;
+    font-family: 'inter-semibold', 'sans-serif';
+    font-size: 20px;
+    line-height: 110%;
+    letter-spacing: -0.8px;
+}
+
+p {
+    color: #251B14;
+    font-family: 'poppins-medium', 'sans-serif';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 162%;
+    letter-spacing: -0.56px;
+}
+
+.title p {
+    font-size: 0.9rem;
+    padding: 24px 0px;
+    line-height: 150%
+}
+
+.p-medium-regular {
+    color: #251B14;
+    font-family: 'poppins-regular', 'sans-serif';
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: -1.6px;
+}
+
+.p-medium-semibold {
+    color: #251B14;
+    font-family: 'poppins-medium', 'sans-serif';
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: -1.6px;
+}
+
+
+.a-propos-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 750px;
+    gap: 16px;
+}
+
+
+.equipe-body {
+    display: flex;
+    align-self: stretch;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.membre-background {
+    display: flex;
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+
+}
+
+.membre1,
+.membre2 {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    border-radius: 32px;
+    height: 484px;
+    min-width: 530px;
+    max-width: 700px;
+}
+
+.membre1 {
+    background: url(membre-alix-delobelle.png), #F1EFEC;
+}
+
+.membre2 {
+    background: url(membre-lucas-veronaV2.png), #F1EFEC;
+}
+
+
+.tag {
+    display: flex;
+    padding: 8px 12px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 99px;
+    background: #251B14;
+}
+
+.tag p {
+    color: #F1EFEC;
+    font-family: 'poppins-regular', 'sans-serif';
+    font-size: 14px;
+    line-height: 90%;
+    letter-spacing: -0.56px;
+}
+
+.tag-clair {
+    display: flex;
+    padding: 8px 12px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 99px;
+    background: #F1EFEC;
+}
+
+.tag-clair p {
+    color: #251B14;
+    font-family: 'poppins-regular', 'sans-serif';
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: -0.56px;
+}
+
+.membre-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding-top: 60px;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+
+.tab .membre-name {
+    padding-top: 160px;
+}
+
+.profil-description-coordonnees {
+    display: flex;
+    gap: 2px;
+    flex-direction: column;
+    align-self: stretch;
+}
+
+.mail,
+.tel {
+    display: flex;
+    gap: 8px;
+}
+
+.procedure-body {
+    display: flex;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 32px 24px;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+
+.etapier {
+    display: flex;
+    height: 300px;
+    min-width: 200px;
+    padding: 24px;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 46px;
+    flex: 1 0 0;
+    border-radius: 32px;
+    background: #F1EFEC;
+}
+
+.etapier .material-symbols-outlined {
+    font-size: 24px;
+    display: inline-block;
+    transform-origin: top right;
+    /* point fixe */
+    transition: transform 0.3s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+
+.etapier-content {
+    display: flex;
+    align-self: stretch;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.3s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.etapier .number {
+    color: #191614;
+    font-family: 'Fraunces', 'sans-serif';
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 110%;
+    /* 52.8px */
+    letter-spacing: -1.92px;
+}
+
+.h3-fiancement,
+.h3-etapier {
+    color: #191614;
+    font-family: 'poppins-medium', 'sans-serif';
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    /* 22px */
+    letter-spacing: -0.8px;
+}
+
+.etapier:hover {
+    box-shadow: 26px 28px 36px -22px rgba(25, 22, 20, 0.35);
+    transform: translateY(-2px);
+}
+
+.etapier:hover .etapier-content {
+    transform: translateY(8px);
+}
+
+.etapier:hover .material-symbols-outlined {
+    transform: scale(1.33);
+    /* 32 / 24 = 1.33 */
+}
+
+.rendez-vous {
+    display: flex;
+    padding: 60px 80px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+
+}
+
+.rendez-vous-background {
+    display: flex;
+    padding: 60px 0px 24px 0px;
+    flex-direction: column;
+    align-self: stretch;
+    border-radius: 32px;
+    background: #251B14;
+}
+
+.calendly {
+    display: flex;
+    width: 100%;
+    margin: 0px 0px;
+}
+
+.calendly-inline-widget {
+    height: 700px;
+    width: 100%;
+}
+
+
+.tarification .title {
+    text-align: center;
+}
+
+.tarification-body {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    justify-content: center;
+    /* centre les cartes si espace restant */
+    width: 100%;
+}
+
+.tarif-sombre,
+.tarif-clair {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 32px;
+    box-sizing: border-box;
+}
+
+
+.tarif-sombre {
+    background: #251B14;
+}
+
+.tarif-clair {
+    background: #F1EFEC;
+}
+
+.tarif-clair .tag,
+.tarif-sombre .tag-clair {
+    width: fit-content;
+}
+
+.tarif-sombre .number {
+    display: flex;
+    padding-top: 16px;
+    padding-bottom: 48px;
+    color: #F1EFEC;
+    font-family: "Fraunces", 'sans-serif';
+    font-size: 54px;
+    font-weight: 350;
+    line-height: 100%;
+    letter-spacing: -2.16px;
+    transition: transform 0.3s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.tarif-clair .number {
+    display: flex;
+    padding-top: 16px;
+    padding-bottom: 48px;
+    color: #191614;
+    font-family: "Fraunces", 'sans-serif';
+    font-size: 54px;
+    font-weight: 350;
+    line-height: 100%;
+    letter-spacing: -2.16px;
+    transition: transform 0.3s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+.tarif-sombre:hover {
+    box-shadow: 22px 24px 30px -25px rgba(25, 22, 20, 0.44);
+}
+
+.tarif-clair:hover {
+    box-shadow: 22px 24px 30px -25px rgba(25, 22, 20, 0.25);
+}
+
+.tarif-sombre:hover .number,
+.tarif-clair:hover .number {
+    transform: translateY(8px);
+}
+
+.tarif-clair-description,
+.tarif-sombre-description {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tarif-clair-description-detail,
+.tarif-sombre-description-detail {
+    display: flex;
+    gap: 8px;
+}
+
+.tarif-sombre-description-detail .material-symbols-outlined {
+    color: #F1EFEC;
+}
+
+.tarif-clair-description-detail .material-symbols-outlined,
+.tarif-sombre-description-detail .material-symbols-outlined {
+    scale: calc(0.9);
+}
+
+.tarif-sombre-description-detail p {
+    color: #FCFCFC;
+}
+
+
+
+.financement {
+    display: flex;
+    padding: 60px 0px;
+    align-items: center;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.role-psychomotricien {
+    display: flex;
+    padding: 60px 80px;
+    align-items: center;
+    gap: 32px;
+    align-self: stretch;
+    justify-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.financement-text {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 80px;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.role-psychomotricien-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.role-psychomotricien-body,
+.financement-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.role-psychomotricien-infos,
+.financement-body-detail {
+    display: flex;
+    align-self: stretch;
+    gap: 24px;
+}
+
+.role-psychomotricien-body-detail {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+}
+
+.financement-public,
+.financement-privé {
+    display: flex;
+    flex: 1 0 0;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.carte {
+    display: flex;
+    padding: 60px 60px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 32px;
+    background: url(carte.png) lightgray 50% / cover no-repeat;
+}
+
+.carte-infos {
+    display: flex;
+    padding: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 69px;
+    border-radius: 32px;
+    background: #F1EFEC;
+    box-shadow: 22px 24px 30px -25px rgba(25, 22, 20, 0.25);
+}
+
+.carte-adresse {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.carte-transports {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.transport-detail {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.transport-detail img {
+    height: 24px;
+}
+
+.carte .bouton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+}
+
+.carte .bouton-secondaire {
+    flex: 1 0 0;
+}
+
+
+/* Style de base du bouton */
+.button {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 12px 20px;
+    border-radius: 99px;
+    background-color: #251B14;
+    gap: 16px;
+    transition: 0.5s;
+    cursor: pointer;
+    text-decoration: none;
+    z-index: 0;
+}
+
+.button span {
+    position: relative;
+    z-index: 2;
+}
+
+.button p {
+    z-index: 3;
+    color: #F1EFEC;
+    letter-spacing: 0.32px;
+}
+
+/* Carré rouge animé */
+.button::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -80px;
+    width: 100px;
+    height: 300px;
+    background: linear-gradient(270deg, #DA4B01 0%, #DA4B01 33%, #FAC05E 33%, #FAC05E 66%, #48A3E0 66%, #48A3E0 100%);
+    transform: translateY(-50%) rotate(30deg);
+    opacity: 0;
+    animation: none;
+    z-index: 1;
+}
+
+/* Hover : animation aller */
+.button:hover::before {
+    opacity: 1;
+    animation: slide-bounce 2s cubic-bezier(0.22, 1.25, 0.36, 1) forwards;
+}
+
+.tab-profil .button {
+    margin: 0px;
+}
+
+.tab-profil .material-symbols-outlined {
+    font-size: 14px;
+    vertical-align: middle;
+    padding-right: 4px;
+}
+
+
+
+/* Animation gauche → droite avec effet bouncy */
+@keyframes slide-bounce {
+    0% {
+        left: -80px;
+        opacity: 1;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        left: calc(110%);
+    }
+}
+
+.title-section {
+    background-color: #F9F8F6;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 200px 80px 140px 80px;
+    gap: 0px;
+}
+
+.title {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    gap: 24px;
+}
+
+.title-h1 {
+    display: flex;
+    flex: 1 0 0;
+}
+
+.title p {
+    max-width: 414px;
+}
+
+.role-psychomotricien-infos .etapier {
+    display: flex;
+    padding: 24px;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 46px;
+    flex: 1 0 0;
+    border-radius: 32px;
+    background: #F1EFEC;
+}
+
+.role-psychomotricien-infos .etapier-content p {
+    align-self: stretch;
+}
+
+
+.motif-consultation {
+    display: flex;
+    padding: 124px 80px 140px 80px;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.motif-enfant-ado,
+.motif-bebe {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 48px;
+    padding-top: 48px;
+    border-radius: 32px;
+    border-bottom: 1px solid #E9E1D0;
+}
+
+.motif-adulte-personne-agee {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding-bottom: 48px;
+    padding-top: 48px;
+    border-radius: 32px;
+}
+
+.motif-title {
+    width: 388px;
+    flex-shrink: 0;
+}
+
+.accordeon-ui .section {
+    position: relative;
+}
+
+.accordeon-ui input[type=radio] {
+    position: absolute;
+    right: 18px;
+    top: 14px;
+    opacity: 0;
+}
+
+.accordeon-ui {
+    position: relative;
+    display: block;
+    gap: 16px;
+}
+
+.accordeon-ui .content {
+    color: #251B14;
+    font-family: 'poppins-medium', 'sans-serif';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 162%;
+    letter-spacing: -0.56px;
+    transition: all .3s ease-in-out;
+    padding-left: 24px;
+}
+
+.accordeon-ui .content ul {
+    list-style: disc;
+}
+
+.accordeon-ui .tag {
+    display: flex;
+    align-items: flex-start;
+    padding: 8px 20px;
+    background: #412E21;
+    color: #F1EFEC;
+    font-family: 'poppins-regular', 'sans-serif';
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 162%;
+    letter-spacing: -0.3px;
+}
+
+.accordeon-tag {
+    display: flex;
+    padding-right: 16px;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 999px;
+    background: #F1EFEC;
+    margin-bottom: 16px;
+}
+
+.accordeon-ui label {
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.accordeon-ui label::before,
+.accordeon-ui label::after {
+    content: '';
+    position: absolute;
+    right: 14px;
+    top: 18px;
+    width: 16px;
+    height: 2px;
+    background-color: #191614;
+    transition: all .3s ease-in-out;
+}
+
+.accordeon-ui label::after {
+    transform: rotate(90deg);
+}
+
+.accordeon-ui input[type="radio"]:checked~.accordeon-tag label::before,
+.accordeon-ui input[type="radio"]:checked~.accordeon-tag label::after {
+    transform: rotate(360deg);
+}
+
+.accordeon-ui .content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+    padding-bottom: 0;
+    transition: padding-bottom 0.3s ease;
+}
+
+.accordeon-ui .content>* {
+    overflow: hidden;
+}
+
+.accordeon-ui input[type="radio"]:checked~.content {
+    grid-template-rows: 1fr;
+    padding-bottom: 24px;
+}
+
+.motif-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.FAQ {
+    display: flex;
+    padding: 60px 80px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 32px 32px 0 0;
+    background-color: #251B14;
+    gap: 48px;
+}
+
+.FAQ .motif-accordeon {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    justify-content: center;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.FAQ .title {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    text-align: center;
+}
+
+.FAQ .title .h2-fraunces,
+.FAQ .title h2 {
+    color: #F1EFEC;
+}
+
+.FAQ-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex: 1 0 0;
+}
+
+.FAQ .accordeon-ui {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+}
+
+.FAQ .accordeon-ui .tag {
+    background: none;
+    color: #F1EFEC;
+}
+
+.FAQ .accordeon-tag {
+    background-color: #251B14;
+}
+
+.FAQ .accordeon-ui label::before,
+.FAQ .accordeon-ui label::after {
+    right: 14px;
+    top: 55%;
+    background-color: #F1EFEC;
+}
+
+.FAQ p {
+    color: #F1EFEC;
+    font-family: "poppins-light", 'sans-serif';
+    letter-spacing: -0.2px;
+}
+
+.FAQ .p-medium-regular {
+    color: #F1EFEC;
+    font-family: "poppins-light", 'sans-serif';
+}
+
+.FAQ .section {
+    border-top: 1px solid #F1EFEC;
+    padding-top: 24px;
+}
+
+.illustration-title {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+    height: 563px;
+    border-radius: 32px;
+    background: url(pen.png) lightgray 50% / cover no-repeat;
+    margin-top: 48px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.tabs input[type='radio'] {
+    display: none;
+}
+
+.tabs label {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 50px;
+    background: #F1EFEC;
+    border: 3px solid #F1EFEC;
+    font-family: "poppins-semibold", 'sans-serif';
+    font-size: 14px;
+    letter-spacing: -0.48px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.tabs label::after {
+    content: none;
+}
+
+.tabs input[type='radio']:checked+label::after {
+    content: '';
+    width: 8px;
+    height: 8px;
+    margin-left: 8px;
+    aspect-ratio: 1 / 1;
+    border-radius: 999px;
+    background: #412E21;
+    animation: dotBounce 0.35s cubic-bezier(.34, 1.56, .64, 1);
+}
+
+@keyframes dotBounce {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.25);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.tabs .tab {
+    width: 100%;
+    order: 1;
+    display: none;
+}
+
+.tabs input[type='radio']:checked+label+.tab {
+    display: block;
+}
+
+.tabs input[type='radio']:checked+label {
+    border-radius: 50px;
+    border: 3px solid #412E21;
+}
+
+.tab-profil-principal {
+    display: flex;
+    align-items: flex-start;
+    gap: 72px;
+    align-self: stretch;
+    padding-top: 24px;
+}
+
+.membre-description {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    flex: 1 0 0;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.tab-profil-secondaire {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    padding-bottom: 48px;
+    padding-top: 100px;
+}
+
+.mes-experiences,
+.mes-coordonnees {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    align-self: stretch;
+    flex: 1 0 0;
+    padding-top: 24px;
+}
+
+.mes-experiences h3,
+.mes-coordonnees h3 {
+    width: 388px;
+    flex-shrink: 0;
+}
+
+.mes-experiences-detail,
+.mes-coordonnees-detail {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 0;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.mes-experiences-detail p,
+.mes-coordonnees-detail p {
+    align-self: stretch;
+    padding: 16px;
+    border-top: 1px solid rgba(37, 27, 20, 0.20);
+}
+
+.mes-experiences .last,
+.mes-coordonnees-detail .last {
+    border-bottom: 1px solid rgba(37, 27, 20, 0.20);
+}
+
+.mobile-menu {
+    margin-left: 0;
+}
+
+
+@media screen and (max-width: 810px) {
+
+
+    .navbar {
+        padding: 30px 0;
+        background: rgba(241, 239, 236, 0.7);
+        backdrop-filter: blur(15px);
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(241, 239, 236, 1);
+        margin-left: 200%;
+        transition: all 0.3s ease;
+    }
+
+    .nav-links.mobile-menu {
+        margin-left: 0;
+    }
+
+    .nav-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .navbar .material-symbols-outlined {
+        display: block;
+    }
+
+    .navbar .nav-links a {
+        font-size: 1em;
+    }
+
+    .navbar .logo {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+    }
+
+    .content-section {
+        gap: 120px;
+    }
+
+    .top-section-titre h1 {
+        font-size: 2.6rem;
+    }
+
+    h1,
+    .title-h1 h1 {
+        font-size: 2.3rem;
+    }
+
+    .title-h1 {
+        align-self: stretch;
+        flex-direction: column;
+    }
+
+    h1 .h1-fraunces {
+        font-size: 1em;
+    }
+
+    h1 .h1-fraunces-page {
+        font-size: 1.1em;
+    }
+
+    .a-propos {
+        flex-direction: column;
+        padding: 0px 20px;
+        gap: 32px;
+    }
+
+    h2 {
+        font-size: 2rem;
+        line-height: 100%;
+    }
+
+    h2 .h2-fraunces {
+        font-size: 2.3rem;
+        line-height: 100%;
+    }
+
+    .p-regular-semibold,
+    .p-medium-semibold,
+    .p-medium-regular {
+        font-size: 1.2rem;
+    }
+
+    .equipe-tab,
+    .tarification,
+    .equipe {
+        padding: 0px 20px;
+        gap: 32px;
+    }
+
+    .equipe-body {
+        flex-direction: column;
+    }
+
+    .equipe .title {
+        text-align: center;
+    }
+
+    .equipe .title .h2-fraunces {
+        line-height: 50%;
+    }
+
+    .equipe-title .color-lines {
+        padding-bottom: 8px;
+    }
+
+    h3 {
+        font-size: 40px;
+    }
+
+    h3 .h3-fraunces {
+        font-size: 3.5rem;
+    }
+
+    h3 .h3-fraunces-small {
+        font-size: 1.9rem;
+    }
+
+    .membre-background {
+        padding: 0px;
+        gap: 48px;
+    }
+
+    .membre1,
+    .membre2 {
+        min-width: auto;
+        background-position: 60%;
+        background-size: cover;
+    }
+
+    .tab .membre1,
+    .tab .membre2 {
+        width: 100%;
+    }
+
+    .tab h3 {
+        font-size: 2rem;
+    }
+
+    .tab .h3-fraunces {
+        font-size: 2.5rem;
+    }
+
+    .tab .membre-background {
+        height: 250px;
+    }
+
+    .membre-background .tag {
+        margin: 20px;
+        gap: 64px;
+    }
+
+    .membre-background .membre-name h3 {
+        padding: 20px;
+    }
+
+    .membre-background .membre-name {
+        padding: 0px;
+        gap: 64px;
+    }
+
+    .profil-description-coordonnees {
+        gap: 8px;
+        border-radius: 0px 0px 32px 32px;
+        padding: 16px 0px;
+        background: #251B14;
+    }
+
+    .profil-description-coordonnees p {
+        color: #FFF;
+        font-family: 'poppins-regular', 'sans-serif';
+    }
+
+    .procedure {
+        padding: 0px 20px;
+    }
+
+    .procedure-body {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .procedure .color-lines {
+        padding-bottom: 8px;
+    }
+
+    .rendez-vous {
+        padding: 0px;
+    }
+
+    .rendez-vous-background {
+        border-radius: 0px;
+        padding-left: 8px;
+        padding-right: 8px;
+        gap: 24px;
+    }
+
+    .tarification {
+        padding: 0px 20px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tarification .color-lines {
+        padding-bottom: 8px;
+    }
+
+    .tarification-body {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: stretch;
+    }
+
+    .tarif-sombre,
+    .tarif-clair {
+        width: auto;
+    }
+
+    .financement {
+        padding: 0px 20px;
+        flex-direction: column;
+    }
+
+    .financement-text {
+        padding: 0px;
+    }
+
+    .financement .color-lines {
+        padding-bottom: 8px;
+    }
+
+    .financement-body-detail {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .fiancement-image img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .carte {
+        padding: 0px 20px 48px 20px;
+        background: none;
+    }
+
+    .carte-infos {
+        padding: 0px;
+        gap: 48px;
+        border-radius: 0px;
+        background: none;
+        box-shadow: none;
+        align-self: stretch;
+    }
+
+    .title-section {
+        flex-direction: column;
+        padding: 120px 20px;
+        gap: 32px;
+    }
+
+    .title-section .title {
+        flex-direction: column;
+    }
+
+    .title-section .title p {
+        padding: 0px 0px;
+    }
+
+    .role-psychomotricien,
+    .motif-consultation {
+        flex-direction: column;
+        padding: 0px 20px 120px 20px;
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .role-psychomotricien-infos {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .role-psychomotricien-image {
+        display: flex;
+        width: 100%;
+        height: 300px;
+        align-items: flex-start;
+
+    }
+
+    .role-psychomotricien-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 24px;
+    }
+
+    .motif-bebe,
+    .motif-adulte-personne-agee,
+    .motif-enfant-ado {
+        flex-direction: column;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        align-self: stretch;
+        border-bottom: 1px solid #E9E1D0;
+        border-radius: 0px;
+        padding-bottom: 24px;
+        padding-top: 24px;
+    }
+
+    .motif-consultation-body {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        align-self: stretch;
+    }
+
+    .motif-title {
+        width: 100%;
+    }
+
+    .accordeon-tag {
+        padding-right: 40px;
+    }
+
+    .transport-detail {
+        flex-direction: column;
+        align-items: self-start;
+        gap: 4px;
+    }
+
+    .FAQ {
+        padding: 60px 20px;
+    }
+
+    .illustration-title {
+        display: flex;
+        width: 100%;
+        height: 140px;
+        align-items: flex-start;
+        margin-top: 0px;
+    }
+
+
+
+    .tab-profil,
+    .tab-profil-principal,
+    .mes-coordonnees,
+    .mes-experiences {
+        flex-direction: column;
+    }
+
+    .tabs {
+        width: 100%;
+
+    }
+
+
+    .mes-coordonnees h3,
+    .mes-experiences h3 {
+        margin: 0;
+        width: 100%;
+    }
+
+    .tab-profil-secondaire {
+        padding-top: 48px;
+        gap: 24px;
+    }
+
+    .tab-profil-secondaire p {
+        padding-left: 0px;
+    }
+
+}
