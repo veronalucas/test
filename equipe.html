@@ -14,7 +14,7 @@
 <body>
 
     <nav class="navbar">
-        <a class="logo" href="#"><img src="Logo-bleu.svg" alt=""></a>
+        <a class="logo" href="index.html"><img src="Logo-bleu.svg" alt=""></a>
         <div class="nav-links">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -168,5 +168,13 @@
 
 </body>
 
+<script>
+    const menuHamburger = document.querySelector(".navbar .material-symbols-outlined")
+    const navLinks = document.querySelector(".nav-links")
+
+    menuHamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('mobile-menu')
+    })
+</script>
 
 </html>
