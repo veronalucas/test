@@ -1,33 +1,33 @@
 @font-face {
     font-family: "poppins-light";
-    src: url(/Site\ 4/fonts/Poppins-Light.ttf)
+    src: url(./fonts/Poppins-Light.ttf)
 }
 
 @font-face {
     font-family: "poppins-medium";
-    src: url(/Site\ 4/fonts/Poppins-Medium.ttf)
+    src: url(./fonts/Poppins-Medium.ttf)
 }
 
 
 @font-face {
     font-family: "poppins-semibold";
-    src: url(/Site\ 4/fonts/poppins-semibold.ttf)
+    src: url(./fonts/poppins-semibold.ttf)
 }
 
 @font-face {
     font-family: "poppins-regular";
-    src: url(/Site\ 4/fonts/poppins-regular.ttf)
+    src: url(./fonts/poppins-regular.ttf)
 }
 
 
 @font-face {
     font-family: "Fraunces-Italic";
-    src: url(/Site\ 4/fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf)
+    src: url(./fonts/Fraunces-Italic-VariableFont_SOFT,WONK,opsz,wght.ttf)
 }
 
 @font-face {
     font-family: "Fraunces";
-    src: url(/Site\ 4/fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf)
+    src: url(./fonts/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf)
 }
 
 
